@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Самостійна робота №1 — Смик Михайло (ІО-41)</title>
+  <!-- 2.8.4. Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111827'/%3E%3Ctext x='16' y='22' fill='%23ffffff' font-family='sans-serif' font-size='16' text-anchor='middle'%3ECS%3C/text%3E%3C/svg%3E">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    header, section, footer {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    h1 { color: #0f172a; }
+    h2 {
+      color: #1d4ed8;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    /* 2.7.1. Різні кольори посилань */
+    a.custom-link:link { color: #16a34a; text-decoration: none; font-weight: bold; }
+    a.custom-link:visited { color: #7e22ce; }
+    a.custom-link:hover { color: #dc2626; text-decoration: underline; }
+    a.custom-link:active { color: #eab308; }
+
+    /* 2.8.2. Фонові зображення */
+    .bg-demo {
+      padding: 24px;
+      color: #ffffff;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #0f172a, #334155);
+    }
+
+    /* 2.9. Таблиці */
+    table.demo-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table.demo-table th, table.demo-table td {
+      border: 1px solid #64748b;
+      padding: 10px;
+      text-align: center;
+    }
+    table.demo-table tr:nth-child(even) {
+      background-color: #f1f5f9;
+    }
+    .form-row { margin-bottom: 12px; }
+    label { display: inline-block; min-width: 180px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header id="top">
+    <h1>Самостійна робота №1 — HTML5: теги, посилання, зображення, таблиці, списки, форми</h1>
+    <p><strong>Виконав:</strong> студент групи ІО-41 Смик Михайло</p>
+    <nav>
+      <a href="#sec-links">До посилань</a> |
+      <a href="#sec-images">До зображень</a> |
+      <a href="#sec-tables">До таблиць</a> |
+      <a href="#sec-lists">До списків</a> |
+      <a href="#sec-forms">До форм</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Пункти 2.1 - 2.6 -->
+    <section>
+      <h2>2.1–2.6. Основи HTML, елементи, атрибути та параграфи</h2>
+      <p title="Підказка через атрибут title">
+        Це приклад параграфа <code>&lt;p&gt;</code> з атрибутом <code>title</code>.
+        Використовуємо форматування: <strong>жирний текст</strong>, <em>курсив</em>, <mark>виділений текст</mark>,
+        формула H<sub>2</sub>O та степінь E = mc<sup>2</sup>.
+      </p>
+      <hr>
+      <p>Текст після горизонтальної лінії <code>&lt;hr&gt;</code> з розривом рядка<br>на новий рядок через тег <code>&lt;br&gt;</code>.</p>
+    </section>
+
+    <!-- Пункт 2.7 -->
+    <section id="sec-links">
+      <h2>2.7. HTML Посилання, кольори посилань та закладки</h2>
+      <p>
+        Зовнішнє посилання у новій вкладці (<code>target="_blank"</code>):
+        <a href="https://w3schoolsua.github.io/html/index.html" target="_blank" rel="noopener" class="custom-link">
+          Підручник HTML українською (W3SchoolsUA)
+        </a>
+      </p>
+      <p>Посилання-закладка (Bookmark): <a href="#top">Повернутися на початок сторінки (#top)</a></p>
+    </section>
+
+    <!-- Пункт 2.8 -->
+    <section id="sec-images">
+      <h2>2.8. HTML Зображення, карта зображень, фонові зображення, &lt;picture&gt; та Favicon</h2>
+
+      <p><strong>1. Звичайне зображення <code>&lt;img&gt;</code> та карта зображень <code>&lt;map&gt;</code>:</strong></p>
+      <img
+        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='120'%3E%3Crect width='200' height='120' fill='%231e293b'/%3E%3Crect x='200' width='200' height='120' fill='%23334155'/%3E%3Ctext x='100' y='65' fill='white' font-family='Arial' font-size='14' text-anchor='middle'%3EЛіва зона (Форма)%3C/text%3E%3Ctext x='300' y='65' fill='white' font-family='Arial' font-size='14' text-anchor='middle'%3EПрава зона (Таблиця)%3C/text%3E%3C/svg%3E"
+        alt="Інтерактивна карта переходу до розділів"
+        width="400"
+        height="120"
+        usemap="#workmap">
+      <map name="workmap">
+        <area shape="rect" coords="0,0,200,120" alt="Перейти до форм" href="#sec-forms">
+        <area shape="rect" coords="200,0,400,120" alt="Перейти до таблиць" href="#sec-tables">
+      </map>
+
+      <p><strong>2. Елемент <code>&lt;picture&gt;</code>:</strong></p>
+      <picture>
+        <source media="(min-width: 650px)" srcset="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='80'%3E%3Crect width='460' height='80' fill='%230f172a'/%3E%3Ctext x='230' y='45' fill='%2338bdf8' font-family='monospace' font-size='15' text-anchor='middle'%3E&lt;picture&gt;: Версія для широких екранів (&gt;=650px)%3C/text%3E%3C/svg%3E">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='80'%3E%3Crect width='300' height='80' fill='%231e293b'/%3E%3Ctext x='150' y='45' fill='white' font-family='monospace' font-size='13' text-anchor='middle'%3E&lt;picture&gt;: Мобільна версія%3C/text%3E%3C/svg%3E" alt="Адаптивне зображення picture">
+      </picture>
+
+      <div class="bg-demo" style="margin-top: 14px;">
+        <strong>3. Блок із фоновим оформленням (Background):</strong> демонстрація CSS background для секції.
+      </div>
+    </section>
+
+    <!-- Пункт 2.9 -->
+    <section id="sec-tables">
+      <h2>2.9. HTML Таблиці: межі, розміри, заголовки, colspan, rowspan та colgroup</h2>
+      <table class="demo-table">
+        <caption>Розклад та модулі проєкту Complex Studio</caption>
+        <colgroup>
+          <col style="background-color: #e2e8f0; width: 20%;">
+          <col span="2" style="width: 40%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Модуль</th>
+            <th>Технологія</th>
+            <th>Статус</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Quantum Core</td>
+            <td>Tensor Solver</td>
+            <td>Готово (100%)</td>
+          </tr>
+          <tr>
+            <td>AI Parser</td>
+            <td>У розробці</td>
+          </tr>
+          <tr>
+            <td>Frontend UI</td>
+            <td colspan="2">Реалізовано на HTML5 + CSS3 за макетом Figma</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Пункт 2.10 -->
+    <section id="sec-lists">
+      <h2>2.10. HTML Списки: невпорядковані, впорядковані та списки описів</h2>
+      <p><strong>Невпорядкований список (<code>&lt;ul&gt;</code>):</strong></p>
+      <ul>
+        <li>HTML5 семантична розмітка</li>
+        <li>CSS3 стилізація та сітки</li>
+        <li>Git та GitHub Pages</li>
+      </ul>
+
+      <p><strong>Впорядкований список (<code>&lt;ol type="I"&gt;</code>):</strong></p>
+      <ol type="I">
+        <li>Створення макета у Figma</li>
+        <li>Верстка HTML-структури</li>
+        <li>Публікація на GitHub Pages</li>
+      </ol>
+
+      <p><strong>Список описів (<code>&lt;dl&gt;</code>):</strong></p>
+      <dl>
+        <dt><strong>HTML</strong></dt>
+        <dd>Мова розмітки гіпертексту для створення структури вебсторінок.</dd>
+        <dt><strong>GitHub Pages</strong></dt>
+        <dd>Сервіс статичного хостингу проєктів безпосередньо з репозиторію GitHub.</dd>
+      </dl>
+    </section>
+
+    <!-- Пункт 3 -->
+    <section id="sec-forms">
+      <h2>3. HTML Форми, елементи форм, типи та атрибути вводу</h2>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Тестова форма студента</legend>
+
+          <div class="form-row">
+            <label for="f-name">Ім'я (text, required):</label>
+            <input type="text" id="f-name" name="fname" value="Михайло Смик" required>
+          </div>
+
+          <div class="form-row">
+            <label for="f-pass">Пароль (password):</label>
+            <input type="password" id="f-pass" name="fpass" placeholder="Введіть пароль">
+          </div>
+
+          <div class="form-row">
+            <label for="f-email">Email (email):</label>
+            <input type="email" id="f-email" name="femail" value="smykmsha@gmail.com">
+          </div>
+
+          <div class="form-row">
+            <label for="f-num">Вік / Курс (number):</label>
+            <input type="number" id="f-num" name="fnum" min="1" max="6" value="2">
+          </div>
+
+          <div class="form-row">
+            <label for="f-date">Дата здачі (date):</label>
+            <input type="date" id="f-date" name="fdate" value="2026-02-20">
+          </div>
+
+          <div class="form-row">
+            <label for="f-color">Колір теми (color):</label>
+            <input type="color" id="f-color" name="fcolor" value="#1d4ed8">
+          </div>
+
+          <div class="form-row">
+            <label for="f-range">Рівень складності (range):</label>
+            <input type="range" id="f-range" name="frange" min="0" max="100" value="80">
+          </div>
+
+          <div class="form-row">
+            <label>Формат навчання (radio):</label>
+            <input type="radio" id="r-day" name="study" value="day" checked> <label for="r-day" style="min-width:auto;">Денна</label>
+            <input type="radio" id="r-ext" name="study" value="ext"> <label for="r-ext" style="min-width:auto;">Заочна</label>
+          </div>
+
+          <div class="form-row">
+            <label>Навички (checkbox):</label>
+            <input type="checkbox" id="c-html" name="skill" value="html" checked> <label for="c-html" style="min-width:auto;">HTML5</label>
+            <input type="checkbox" id="c-git" name="skill" value="git" checked> <label for="c-git" style="min-width:auto;">Git</label>
+          </div>
+
+          <div class="form-row">
+            <label for="f-browser">Браузер (datalist):</label>
+            <input list="browsers" id="f-browser" name="browser" placeholder="Оберіть або введіть">
+            <datalist id="browsers">
+              <option value="Google Chrome">
+              <option value="Mozilla Firefox">
+              <option value="Microsoft Edge">
+            </datalist>
+          </div>
+
+          <div class="form-row">
+            <label for="f-group">Група (select):</label>
+            <select id="f-group" name="fgroup">
+              <option value="io-41" selected>ІО-41</option>
+              <option value="io-42">ІО-42</option>
+              <option value="io-43">ІО-43</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="f-note">Коментар (textarea):</label>
+            <textarea id="f-note" name="fnote" rows="3" cols="40">Усі приклади самостійної роботи №1 виконано.</textarea>
+          </div>
+
+          <button type="submit">Надіслати форму</button>
+          <button type="reset">Очистити</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <!-- Пункт 5 -->
+    <section>
+      <h2>5. Семантичні елементи HTML5</h2>
+      <article>
+        <h3>Використані семантичні теги на цій сторінці</h3>
+        <p>
+          У структурі документа застосовано семантичні контейнери HTML5:
+          <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+          <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;fieldset&gt;</code>,
+          <code>&lt;legend&gt;</code> та <code>&lt;footer&gt;</code>.
+        </p>
+        <details>
+          <summary>Натисніть, щоб переглянути підсумок (тег &lt;details&gt;)</summary>
+          <p>Семантична розмітка покращує SEO-індексацію, доступність (Accessibility) та читабельність коду.</p>
+        </details>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Смик Михайло, група ІО-41, ФІОТ КПІ ім. Ігоря Сікорського.</p>
+  </footer>
+
+</body>
+</html>
